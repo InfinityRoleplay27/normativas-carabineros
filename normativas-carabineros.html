@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Normativas Carabineros - Infinity Roleplay</title>
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      position: relative;
+      min-height: 100vh;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Escudo_Carabineros_de_Chile.svg');
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: 300px;
+      background-attachment: fixed;
+      opacity: 1;
+    }
+
+    /* Capa para oscurecer el fondo y bajar opacidad */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/1/1a/Escudo_Carabineros_de_Chile.svg') center center no-repeat;
+      background-size: 300px;
+      opacity: 0.05;
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      color: #003366; /* Azul Carabineros */
+      font-size: 2.8rem;
+      margin-bottom: 5px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+      font-style: italic;
+    }
+
+    section {
+      margin-bottom: 30px;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 7px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 1;
+    }
+
+    section h2 {
+      color: #003366;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #003366;
+      padding-bottom: 6px;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      color: #333;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 40px;
+      border-top: 1px solid #ddd;
+      padding-top: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Botón Discord */
+    .discord-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #5865F2;
+      color: white;
+      padding: 12px 18px;
+      font-weight: bold;
+      font-size: 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(88,101,242,0.4);
+      transition: background-color 0.3s ease;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .discord-btn:hover {
+      background-color: #4752c4;
+    }
+
+    .discord-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: white;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .discord-btn {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="discord-btn" href="https://discord.gg/3CxRy7fgBw" target="_blank" rel="noopener noreferrer" title="Únete a nuestro Discord">
+    <!-- Icono Discord SVG -->
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+      <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.12.099.246.1981.3727.2924a.0766.0766 0 01-.0064.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.106c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.028c1.961-.6067 3.95-1.5219 6.002-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6595a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1824 0-2.1568-1.0857-2.1568-2.419 0-1.3332.9554-2.4189 2.1568-2.4189 1.2108 0 2.1757 1.0952 2.1569 2.419 0 1.3332-.9461 2.4189-2.1569 2.4189z"></path>
+    </svg>
+    Discord
+  </a>
+
+<header>
+  <h1>Normativas Carabineros de Chile</h1>
+  <p>Servidor Roleplay Infinity Roleplay - Respeta las reglas para una experiencia justa y divertida</p>
+</header>
+
+<section>
+  <h2>1. Normas Generales</h2>
+  <ul>
+    <li>Respetar siempre el rol y evitar el meta gaming (no usar información fuera de rol).</li>
+    <li>Prohibido el power gaming (forzar acciones sin dar chance a la reacción del otro jugador).</li>
+    <li>El rol debe ser coherente con la realidad de Carabineros de Chile y sus procedimientos.</li>
+    <li>No abusar de las armas o fuerza excesiva sin justificación en rol.</li>
+    <li>Queda prohibido el uso de glitches o exploits para obtener ventaja dentro del servidor.</li>
+    <li>Evitar el uso de lenguaje ofensivo o discriminatorio durante el rol y en los canales del servidor.</li>
+    <li>Se debe respetar la jerarquía policial dentro del servidor y las órdenes de los superiores.</li>
+    <li>Cualquier conducta antideportiva o tóxica puede ser sancionada con advertencias, jail o ban.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>2. Procedimientos Policiales</h2>
+  <ul>
+    <li>Seguir el protocolo de detención y uso de la fuerza establecido por Carabineros, siempre justificando el actuar en rol.</li>
+    <li>Al realizar controles vehiculares, se debe solicitar documentos en rol y actuar con respeto y profesionalismo.</li>
+    <li>Queda prohibido abusar de la autoridad o realizar arrestos sin causa válida dentro del rol.</li>
+    <li>En caso de disparos, debe existir un motivo válido (como defensa propia o proteger a terceros).</li>
+    <li>Los registros y fichas de detenidos deben ser realizados correctamente en rol y con información coherente.</li>
+    <li>Se debe respetar el tiempo de detención y no mantener en jail o esposados a otros jugadores de forma excesiva.</li>
+    <li>El uso de vehículos policiales es exclusivo para labores de Carabineros y debe ser manejado con responsabilidad.</li>
+    <li>Es obligatorio el uso de la radio policial para mantener coordinación y evitar confusiones en operaciones.</li>
+    <li>Queda prohibido el robo o vandalismo de propiedades dentro del rol siendo Carabineros.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>3. Conducta y Disciplina</h2>
+  <ul>
+    <li>Evitar conductas tóxicas, insultos o actitudes disruptivas dentro del servidor.</li>
+    <li>Acatar las órdenes de superiores y respetar las decisiones del staff del servidor.</li>
+    <li>El incumplimiento reiterado de las normativas será sancionado según la gravedad, desde advertencias hasta expulsiones definitivas.</li>
+    <li>Promover un ambiente de respeto y compañerismo entre todos los jugadores.</li>
+    <li>No se permite el abuso de bugs, glitches o mecánicas del juego para obtener ventajas.</li>
+    <li>Está prohibido el uso de lenguaje inapropiado o discriminatorio en cualquier canal oficial del servidor.</li>
+    <li>Fomentar la colaboración y el trabajo en equipo para mantener un rol policial realista y entretenido.</li>
+    <li>Se prohíbe la difusión de información sensible o privada del servidor sin autorización.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>4. Uso de Armas y Equipamiento</h2>
+  <ul>
+    <li>El uso de armas está limitado a situaciones justificadas dentro del rol, como defensa personal o protección de terceros.</li>
+    <li>No se permite disparar sin antes realizar advertencias claras o avisar en rol.</li>
+    <li>El uso de equipo especial (chalecos, armas largas, etc.) debe estar autorizado por la jefatura policial.</li>
+    <li>Está prohibido usar armas para intimidar fuera del rol o abusar de su uso en situaciones de bajo riesgo.</li>
+    <li>Los disparos al aire solo están permitidos en casos de advertencia dentro del rol y nunca para molestar o trollear.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>5. Procedimientos en Eventos y Emergencias</h2>
+  <ul>
+    <li>En caso de eventos especiales o emergencias dentro del servidor, seguir las indicaciones de los organizadores o staff.</li>
+    <li>Colaborar activamente en el rol para garantizar el orden y el desarrollo correcto del evento.</li>
+    <li>No abusar del rol de emergencia para obtener ventajas o eludir reglas.</li>
+    <li>Respetar siempre las cadenas de mando y protocolos definidos para cada situación.</li>
+    <li>En accidentes o situaciones críticas, actuar de forma coherente y profesional en el rol.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>6. Reportes y Quejas</h2>
+  <ul>
+    <li>Todo jugador puede realizar reportes ante conductas inapropiadas o incumplimiento de normativas.</li>
+    <li>Los reportes deben ser claros, con pruebas válidas y respetando el proceso de revisión del staff.</li>
+    <li>Evitar usar los reportes para molestar o acosar a otros jugadores injustificadamente.</li>
+    <li>El staff revisará cada reporte con seriedad y aplicará sanciones si corresponde.</li>
+  </ul>
+</section>
+
+<footer>
+  © 2025 Infinity Roleplay - Normativas Carabineros de Chile
+</footer>
+
+</body>
+</html>
